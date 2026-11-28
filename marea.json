@@ -2,26 +2,6 @@
  "station": "San Fernando",
  "observed": [
   {
-   "t": "2026-11-26T15:45:00-03:00",
-   "h": 1.48
-  },
-  {
-   "t": "2026-11-26T16:45:00-03:00",
-   "h": 1.54
-  },
-  {
-   "t": "2026-11-26T17:45:00-03:00",
-   "h": 1.93
-  },
-  {
-   "t": "2026-11-26T18:45:00-03:00",
-   "h": 2.11
-  },
-  {
-   "t": "2026-11-26T19:45:00-03:00",
-   "h": 2.15
-  },
-  {
    "t": "2026-11-26T20:45:00-03:00",
    "h": 2.06
   },
@@ -192,33 +172,50 @@
   {
    "t": "2026-11-28T14:45:00-03:00",
    "h": 0.87
+  },
+  {
+   "t": "2026-11-28T15:45:00-03:00",
+   "h": 0.76
+  },
+  {
+   "t": "2026-11-28T16:45:00-03:00",
+   "h": 0.67
+  },
+  {
+   "t": "2026-11-28T17:45:00-03:00",
+   "h": 0.6
+  },
+  {
+   "t": "2026-11-28T18:45:00-03:00",
+   "h": 0.82
+  },
+  {
+   "t": "2026-11-28T19:45:00-03:00",
+   "h": 1.45
   }
  ],
  "forecast": {
-  "validity": "VALIDO DESDE LAS 07:00 Hs DE 28/11/2026 HASTA LAS 19:00 Hs DE 28/11/2026",
-  "correction": "COINCIDIENDO CON LOS VALORES INDICADOS EN LAS TABLAS DE MAREA.-",
+  "validity": "VALIDO DESDE LAS 15:00 Hs DE 28/11/2026 HASTA LAS 03:00 Hs DE 29/11/2026",
+  "correction": "VEINTE CENTÍMETROS SOBRE LOS VALORES INDICADOS EN LAS TABLAS DE MAREA, LUEGO DISMINUYENDO HASTA COINCIDIR CON ESTOS.-",
   "extremes": [
    {
-    "type": "pleamar",
-    "t": "2026-11-28T11:00:00-03:00",
-    "h": 1.35
-   },
-   {
     "type": "bajamar",
-    "t": "2026-11-28T18:00:00-03:00",
-    "h": 0.65
+    "t": "2026-11-28T17:30:00-03:00",
+    "h": 0.8
    },
    {
     "type": "pleamar",
     "t": "2026-11-28T23:00:00-03:00",
-    "h": 1.65
+    "h": 1.9
+   },
+   {
+    "type": "bajamar",
+    "t": "2026-11-29T07:00:00-03:00",
+    "h": 0.7
    }
   ],
-  "perspective": {
-   "day": "29 DE NOVIEMBRE DE 2026",
-   "text": "DIEZ CENTÍMETROS POR DEBAJO DE LOS VALORES INDICADOS EN LAS TABLAS DE MAREA.-"
-  }
+  "perspective": null
  },
  "errors": {},
- "fetchedAt": "2026-11-28T17:59:50+00:00"
+ "fetchedAt": "2026-11-28T23:36:48+00:00"
 }
