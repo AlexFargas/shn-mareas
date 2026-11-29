@@ -2,34 +2,6 @@
  "station": "San Fernando",
  "observed": [
   {
-   "t": "2026-11-27T12:45:00-03:00",
-   "h": 0.74
-  },
-  {
-   "t": "2026-11-27T13:45:00-03:00",
-   "h": 0.66
-  },
-  {
-   "t": "2026-11-27T14:45:00-03:00",
-   "h": 0.59
-  },
-  {
-   "t": "2026-11-27T15:45:00-03:00",
-   "h": 0.51
-  },
-  {
-   "t": "2026-11-27T16:45:00-03:00",
-   "h": 0.44
-  },
-  {
-   "t": "2026-11-27T17:45:00-03:00",
-   "h": 0.37
-  },
-  {
-   "t": "2026-11-27T18:45:00-03:00",
-   "h": 0.53
-  },
-  {
    "t": "2026-11-27T19:45:00-03:00",
    "h": 1.17
   },
@@ -192,17 +164,40 @@
   {
    "t": "2026-11-29T11:45:00-03:00",
    "h": 1.21
+  },
+  {
+   "t": "2026-11-29T12:45:00-03:00",
+   "h": 1.1
+  },
+  {
+   "t": "2026-11-29T13:45:00-03:00",
+   "h": 0.97
+  },
+  {
+   "t": "2026-11-29T14:45:00-03:00",
+   "h": 0.88
+  },
+  {
+   "t": "2026-11-29T15:45:00-03:00",
+   "h": 0.79
+  },
+  {
+   "t": "2026-11-29T16:45:00-03:00",
+   "h": 0.71
+  },
+  {
+   "t": "2026-11-29T17:45:00-03:00",
+   "h": 0.64
+  },
+  {
+   "t": "2026-11-29T18:45:00-03:00",
+   "h": 0.59
   }
  ],
  "forecast": {
-  "validity": "VALIDO DESDE LAS 07:00 Hs DE 29/11/2026 HASTA LAS 19:00 Hs DE 29/11/2026",
-  "correction": "DIEZ CENTÍMETROS SOBRE LOS VALORES INDICADOS EN LAS TABLAS DE MAREA, LUEGO AUMENTANDO HASTA VEINTE CENTÍMETROS SOBRE ESTOS.-",
+  "validity": "VALIDO DESDE LAS 15:00 Hs DE 29/11/2026 HASTA LAS 03:00 Hs DE 30/11/2026",
+  "correction": "DIEZ CENTÍMETROS SOBRE LOS VALORES INDICADOS EN LAS TABLAS DE MAREA, LUEGO DISMINUYENDO HASTA DIEZ CENTÍMETROS POR DEBAJO DE ESTOS.-",
   "extremes": [
-   {
-    "type": "pleamar",
-    "t": "2026-11-29T12:00:00-03:00",
-    "h": 1.3
-   },
    {
     "type": "bajamar",
     "t": "2026-11-29T18:00:00-03:00",
@@ -211,14 +206,16 @@
    {
     "type": "pleamar",
     "t": "2026-11-30T00:00:00-03:00",
-    "h": 1.9
+    "h": 1.8
+   },
+   {
+    "type": "bajamar",
+    "t": "2026-11-30T08:00:00-03:00",
+    "h": 0.6
    }
   ],
-  "perspective": {
-   "day": "30 DE NOVIEMBRE DE 2026",
-   "text": "COINCIDIENDO CON LOS VALORES INDICADOS EN LAS TABLAS DE MAREA.-"
-  }
+  "perspective": null
  },
  "errors": {},
- "fetchedAt": "2026-11-29T15:47:29+00:00"
+ "fetchedAt": "2026-11-29T22:32:39+00:00"
 }
