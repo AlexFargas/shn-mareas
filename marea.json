@@ -2,29 +2,13 @@
  "station": "San Fernando",
  "observed": [],
  "forecast": {
-  "validity": "VALIDO DESDE LAS 23:00 Hs DE 30/11/2026 HASTA LAS 11:00 Hs DE 01/12/2026",
-  "correction": "VEINTE CENTIMETROS SOBRE LOS VALORES INDICADOS EN LAS TABLAS DE MAREA, LUEGO DISMINUYENDO HASTA COINCIDIR CON ESTOS.-",
-  "extremes": [
-   {
-    "type": "pleamar",
-    "t": "2026-12-01T02:00:00-03:00",
-    "h": 1.95
-   },
-   {
-    "type": "bajamar",
-    "t": "2026-12-01T10:00:00-03:00",
-    "h": 0.7
-   },
-   {
-    "type": "pleamar",
-    "t": "2026-12-01T12:30:00-03:00",
-    "h": 0.9
-   }
-  ],
+  "validity": "",
+  "correction": "",
+  "extremes": [],
   "perspective": null
  },
  "errors": {
   "observed": "Columna San Fernando no encontrada en el CSV del SHN"
  },
- "fetchedAt": "2026-12-01T05:59:38+00:00"
+ "fetchedAt": "2026-12-02T02:02:56+00:00"
 }
