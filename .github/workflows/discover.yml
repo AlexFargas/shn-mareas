@@ -1,0 +1,12 @@
+name: Descubrir SHN (temporal)
+on:
+  push:
+    branches: [claude/shn-discovery]
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: npm i playwright@1 && npx playwright install --with-deps chromium
+      - run: node discover.js
